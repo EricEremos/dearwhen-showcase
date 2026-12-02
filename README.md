@@ -1,33 +1,40 @@
-<p align="center"><strong>DEARWHEN</strong></p>
+<a href="https://dwhen.pages.dev/preview"><img src="assets/dearwhen-hero-20261203.png" width="100%" alt="Dearwhen. Find a time together. Then everyone agrees, one by one. Beside the headline, a phone shows a sample room: the month of November 2026 with dots for who is free each day and Tuesday the 10th selected."></a>
 
-<h1 align="center">Find a time together.</h1>
+<p align="center"><b>Shared scheduling rooms. Everyone shares when they could meet; the room finds the time<br>you all share, and it becomes the meeting only when each person agrees.</b></p>
 
-<p align="center">A private room where each person paints the times they could meet, the room finds the stretch everyone shares, and a time becomes the meeting only when each person agrees.</p>
+<p align="center"><a href="https://dwhen.pages.dev/preview"><b>Try the sample room →</b></a> · <a href="assets/dearwhen-film-20261203.mp4">Watch the 20-second film</a> · <a href="assets/dearwhen-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/dearwhen-poster-20261203.png">Poster</a></p>
 
-<p align="center"><a href="https://dwhen.pages.dev"><b>Open Dearwhen →</b></a><br><sub>Try the sample room without an account.</sub></p>
+<p align="center"><a href="assets/dearwhen-film-20261203.mp4"><img src="assets/dearwhen-teaser-20261203.gif" width="100%" alt="Six seconds of the film: in the sample room, Propose this time is pressed and Everyone is free on Tuesday becomes Can you make Tuesday? 13:00 to 14:30, waiting for everyone's agreement."></a></p>
 
-<p align="center"><a href="assets/dearwhen-promo-20261114.mp4"><img src="assets/dearwhen-promo-20261114.gif" alt="Dearwhen film: three seatmates sit on the day as bars, one per person's free time; the real day rows show where they overlap; the shared opening is answered, one person proposes Tuesday, each agrees in turn, and the three sit together on the agreed time." width="100%"></a></p>
+## See who's free
 
-<p align="center"><sub>Real screens of Dearwhen's public sample room (three sample people), captured on 14 November 2026 by pressing the product's own controls. The seatmates are drawn by the product's own character code.</sub><br><a href="assets/dearwhen-promo-20261114.mp4">Watch the full film</a> · <a href="assets/dearwhen-promo-20261114-poster.png">Still frame</a> · <a href="assets/dearwhen-promo-20261114-manifest.json">Capture details</a></p>
+<img src="assets/dearwhen-feature-1-20261203.png" width="100%" alt="See who's free. The month at a glance with coloured dots for You, Alex and Jamie, and Everyone is free on Tuesday, 13:00–14:30; below, the week view with each person's free blocks side by side.">
 
-## Paint when you could meet
+Everyone in a room paints the times that work for them, or keeps their times private and shares only what the room needs. The room lays each person's time on the same days and names the stretch you all share.
 
-Everyone in a room paints the half-hours that work for them. The room lays each person's time on the same day and names the stretch you all share: everyone is free on Tuesday, 13:00 to 14:30.
+## Each person agrees
 
-<p align="center"><img src="assets/dearwhen-room-20261114.png" width="100%" alt="A Dearwhen room, AI Mentorship, with You, Alex and Jamie: the month at a glance with marks on the days people offered, and beside it, Everyone is free on Tuesday, 13:00 to 14:30, with Propose this time."></p>
+<img src="assets/dearwhen-feature-2-20261203.png" width="100%" alt="Each person agrees. Can you make Tuesday? 13:00–14:30, Hong Kong time, waiting for everyone's agreement, then the same proposal with Alex agreed.">
 
-## It becomes the meeting when everyone agrees
+One person proposes the time. It stays a proposal until each person agrees for themselves, and the room shows who has and who has yet to reply.
 
-One person proposes the time. It stays a proposal until each person agrees, and the room shows who has. Then it is on the shared schedule, confirmed.
+## On the shared schedule
 
-<p align="center"><img src="assets/dearwhen-agreed-20261114.png" width="100%" alt="The room's shared schedule: AI Mentorship on Tuesday 10 November, 13:00 to 14:30, confirmed, with Alex, Jamie and You agreed, and Add to calendar."></p>
+<img src="assets/dearwhen-feature-3-20261203.png" width="100%" alt="On the shared schedule. Your shared schedule lists Tuesday 10 November, 13:00–14:30 and Thursday 12 November, 18:00–19:30, both confirmed, with the next meeting ready to add to a calendar; on a phone, Everyone has agreed. The meeting is on the shared schedule.">
 
-<p align="center"><sub>The public sample room, with three sample people and sample times.</sub></p>
+When everyone has agreed, the meeting is confirmed on the room's shared schedule, with the next one ready to add to your calendar.
 
 ## Development status
 
 Dearwhen is live at [dwhen.pages.dev](https://dwhen.pages.dev). The source code is private.
 
+<details>
+<summary>About the film and the pictures</summary>
+
+Every screen on this page is Dearwhen's public sample room at [dwhen.pages.dev/preview](https://dwhen.pages.dev/preview), captured on 3 December 2026 from its live, newest release. The room, its title and the people in it (You, Alex and Jamie) are the app's own sample content, and changes reset on refresh. Desktop views are cropped to their top section. The film adds the ground, the type, browser frames, a cursor and blue rings; its sound is synthesized for this film.
+
+</details>
+
 ---
 
-[More projects by Hyunjun Kim](https://github.com/EricEremos) · [Get in touch](https://www.linkedin.com/in/ericmos/)
+[More projects by Hyunjun (Eric) Kim](https://github.com/EricEremos) · [Portfolio](https://eric-kim.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/ericmos/)

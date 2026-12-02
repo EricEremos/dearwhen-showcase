@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Dearwhen public sample room dwhen.pages.dev/preview captured 3 Dec 2026",
+ "files": {
+  "dearwhen-feature-1-20261203.png": {
+   "bytes": 283147,
+   "sha256": "b9c2337175c433b661cdd2d8efbd9012d7c8fc4656d5b0e468980065aafb337d"
+  },
+  "dearwhen-feature-2-20261203.png": {
+   "bytes": 288276,
+   "sha256": "e9f81d58cf0863d51c3905d89fc908c85af3804d5b13f0662e96fead407c1963"
+  },
+  "dearwhen-feature-3-20261203.png": {
+   "bytes": 324148,
+   "sha256": "df6883eeea083c2737524bc45aa067e77fe29da46e014074365c475fbabe282a"
+  },
+  "dearwhen-film-20261203-9x16.mp4": {
+   "bytes": 8930508,
+   "sha256": "344d02bdb7b8ae5721b8162528fca53d3cc475b1d5227c4b0d76b6e1a0f72352"
+  },
+  "dearwhen-film-20261203.mp4": {
+   "bytes": 9007729,
+   "sha256": "a5cbdea36d9744ba4af7c7a5489c12e8ab0a2c35e6b00249314d823182d2b76d"
+  },
+  "dearwhen-hero-20261203.png": {
+   "bytes": 180272,
+   "sha256": "bdd3a83ed9bd716f7c0b9b9af5cabc7a235e8ec8060b650f6e9d033e55622426"
+  },
+  "dearwhen-poster-20261203.png": {
+   "bytes": 273279,
+   "sha256": "62269c640583b23a0634810f40e87723ef434ce68b442e6a598ab19215856bf3"
+  },
+  "dearwhen-teaser-20261203.gif": {
+   "bytes": 2365228,
+   "sha256": "d18a7de7b80c67e86e954becc896a4b9e240ea327e9f651689447ce899e61b27"
+  }
+ }
+}
