@@ -24,9 +24,9 @@ One person proposes the time. It stays a proposal until each person agrees for t
 
 When everyone has agreed, the meeting is confirmed on the room's shared schedule, with the next one ready to add to your calendar.
 
-## Development status
+## Availability
 
-Dearwhen is live at [dwhen.pages.dev](https://dwhen.pages.dev). The source code is private.
+Dearwhen is live at [dwhen.pages.dev](https://dwhen.pages.dev).
 
 <details>
 <summary>About the film and the pictures</summary>
